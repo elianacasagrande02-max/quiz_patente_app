@@ -20,11 +20,19 @@ body{
 }
 
 h1{
-  margin: 10px 0 18px 0;
-  text-align:center;
+  margin: 14px 0 60px 0; /* ↑ più aria sotto */
+  text-align: center;
   font-size: 22px;
   letter-spacing: 0.2px;
 }
+.home-sub{
+  margin: 0 0 18px 0; /* aria sotto al testo prima dei bottoni */
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.35;
+}
+
 
 /* MENU */
 #menu{
@@ -90,30 +98,49 @@ h1{
 /* DOMANDA */
 #domanda{
   font-size: 18px;
-  line-height: 1.35;
+  line-height: 1.4;
+  font-weight: 650;
+  letter-spacing: 0.1px;
 }
 
+
 /* barra simulazione */
-#barraSimulazione{
-  display:flex;
-  gap:10px;
-  flex-wrap:wrap;
-  font-size: 13px;
-  color: var(--muted);
-  background: #fafbfc;
-  border: 1px solid var(--border);
-  padding: 10px 12px;
-  border-radius: 14px;
+#card{
+  position: relative;
+  padding-top: 72px;
 }
+
+#barraSimulazione{
+  position: absolute;
+  top: 12px;
+  left: 60px;
+  right: 12px;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+
+  font-size: 13px;
+  white-space: nowrap;
+}
+
 
 /* immagine */
 #immagine{
   display:none;
-  width:100%;
-  max-width: 360px;
+  width: 100%;
+  max-width: 420px;
+
+  /* evita immagini “sbarra” e mantiene proporzioni */
+  max-height: 240px;
+  height: auto;
+  object-fit: contain;
+
   border-radius: 14px;
   border: 1px solid var(--border);
-  align-self:center;
+  align-self: center;
+  background: #fff;
 }
 
 /* RISPOSTE */
@@ -189,8 +216,15 @@ h1{
 
 /* Mobile fine tuning */
 @media (max-width: 420px){
-  h1{ font-size: 20px; }
-  #card{ padding: 16px; padding-top: 56px; }
-  .cerchio{ width: 58px; height: 58px; font-size: 20px; }
-  #domanda{ font-size: 17px; }
+  #immagine{
+    max-height: 200px;
+    max-width: 100%;
+  }
+ #domanda{
+  font-size: 13.5px;
+  line-height: 1.25;
 }
+}
+
+
+

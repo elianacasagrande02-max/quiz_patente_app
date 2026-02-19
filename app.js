@@ -25,7 +25,7 @@ const menu = document.getElementById("menu");
 // Barra simulazione
 const elBarraSim = document.getElementById("barraSimulazione");
 const elTimer = document.getElementById("timer");
-const elStatusErrori = document.getElementById("statusErrori");
+const elStatusErrori = document.getElementById("statusErrori"); 
 const elStatusDomanda = document.getElementById("statusDomanda");
 
 // Eventi
@@ -70,9 +70,9 @@ function aggiornaBarraSimulazione() {
 
   const m = String(Math.floor(tempoRimanente / 60)).padStart(2, "0");
   const s = String(tempoRimanente % 60).padStart(2, "0");
-  elTimer.textContent = `Tempo: ${m}:${s}`;
-  elStatusErrori.textContent = `Errori: ${errori}`;
-  elStatusDomanda.textContent = `Domanda: ${Math.min(indice + 1, 30)}/30`;
+
+  elTimer.textContent = `${m}:${s}`;
+  elStatusDomanda.textContent = `${Math.min(indice + 1, 30)}/30`;
 }
 
 // --------- Caricamento domande ----------
