@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz Patente</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>Quiz Patente</h1>
+
+<div id="menu" class="home">
+  <div class="home-card">
+    <h2 class="home-title">Scegli modalità</h2>
+    <p class="home-sub">Allenati liberamente oppure simula l’esame (30 domande / 20 minuti).</p>
+
+    <div class="home-actions">
+      <button id="btnAllenamento" class="primary">
+        Allenamento
+        <span class="small">Domande casuali infinite</span>
+      </button>
+
+      <button id="btnSimulazione" class="secondary">
+        Simulazione esame
+        <span class="small">30 domande • 20 minuti</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+
+<div id="card" style="display:none;">
+
+  <!-- Freccia overlay -->
+  <button id="btnMenu" class="back-btn" aria-label="Torna al menu">←</button>
+
+  <!-- Contenuto card -->
+  <div class="contenuto-card">
+    <div id="domanda"></div>
+
+    <!-- Barra visibile SOLO in simulazione -->
+    <div id="barraSimulazione" style="display:none;">
+      <span id="timer">Tempo: 20:00</span>
+      <span id="statusErrori" style="margin-left:12px;">Errori: 0</span>
+      <span id="statusDomanda" style="margin-left:12px;">Domanda: 1/30</span>
+    </div>
+
+    <img id="immagine" alt="Immagine domanda" />
+
+    <div id="risposte">
+      <label class="opzione">
+        <input type="radio" name="vf" value="true" />
+        <span class="cerchio">V</span>
+      </label>
+
+      <label class="opzione">
+        <input type="radio" name="vf" value="false" />
+        <span class="cerchio">F</span>
+      </label>
+    </div>
+
+    <button id="conferma">Conferma</button>
+
+    <div id="feedback"></div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
+
