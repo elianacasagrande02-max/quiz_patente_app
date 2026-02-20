@@ -3,20 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Quiz Patente</title>
+  <title>VROOM</title>
   <link rel="stylesheet" href="style.css" />
-  <!-- defer = carica il JS dopo che l'HTML è pronto -->
   <script src="app.js" defer></script>
 </head>
 
 <body>
 
-  <h1>Quiz Patente</h1>
+  <h1>vroom.</h1>
 
   <!-- MENU HOME -->
   <div id="menu" class="home">
     <div class="home-card">
-      <h2 class="home-title">Scegli modalità</h2>
+
+      <h2 class="home-title">Quiz Patente A/B</h2>
+
       <p class="home-sub">
         Allenati liberamente con domande infinite o simula l’esame (30 domande / 20 minuti).
       </p>
@@ -25,22 +26,27 @@
         <button id="btnAllenamento" class="primary">Allenamento</button>
         <button id="btnSimulazione" class="secondary">Simulazione esame</button>
       </div>
+
+      <!-- Nota: promise -->
+      <p class="home-promise">WIP: Spiegazioni in arrivo per studiare ancora meglio!</p>
+
     </div>
   </div>
 
   <!-- CARD QUIZ -->
   <div id="card" style="display:none;">
 
-    <!-- Freccia -->
-    <button id="btnMenu" class="back-btn" aria-label="Torna al menu">←</button>
+    <!-- TOPBAR -->
+    <div class="topbar">
+      <button id="btnMenu" class="back-btn" aria-label="Torna al menu">←</button>
 
-    <!-- Barra simulazione (solo simulazione) -->
-    <div id="barraSimulazione" style="display:none;">
-      <span id="timer">20:00</span>
-      <span id="statusDomanda">1/30</span>
+      <div id="barraSimulazione" style="display:none;">
+        <span id="timer">20:00</span>
+        <span id="statusDomanda">1/30</span>
+      </div>
     </div>
 
-    <!-- Contenuto -->
+    <!-- Contenuto card -->
     <div class="contenuto-card">
 
       <div id="domanda"></div>
@@ -68,6 +74,5 @@
 
 </body>
 </html>
-
 
 
